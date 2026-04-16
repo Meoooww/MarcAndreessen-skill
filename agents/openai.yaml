@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marc Andreessen Perspective"
+  short_description: "Startup, AI, and a16z strategy lens"
+  default_prompt: "Use $marc-andreessen-perspective to evaluate this company, market, or AI trend."
